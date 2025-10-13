@@ -1,0 +1,21 @@
+{
+  "paper_title": "Morning Paper",
+  "aws_region": "",
+  "sender_email": "",
+  "recipient_email": "",
+  "email_subject": "Morning Paper",
+  "save_local": true,
+  
+  "locations": [
+    {
+      "lat": "37.2710",
+      "lon": "-79.9414",
+      "name": "Roanoke, VA"
+    },
+    {
+      "lat": "32.5236",
+      "lon": "-93.7635",
+      "name": "Shreveport, LA"
+    }
+  ]
+}
